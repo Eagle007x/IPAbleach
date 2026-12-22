@@ -1,5 +1,4 @@
 name: Clean IPA
-
 on:
   workflow_dispatch:
     inputs:
